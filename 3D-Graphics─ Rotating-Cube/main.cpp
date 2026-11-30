@@ -89,7 +89,7 @@ static void display(void)
     glRotatef(degreeY, 0,1,0);
     glRotatef(degreeZ, 0,0,1);
 
-    glScalef(2,1,1);
+    glScalef(1,1,1);
 
     cube();
 
